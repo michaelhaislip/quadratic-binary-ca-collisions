@@ -1,0 +1,21 @@
+Approved license allocation for the intended release
+
+Manuscripts, explanatory text, audit prose and original datasets: CC BY4.0.
+Original verification software and original formal-proof sources: MIT.
+Original factual metadata in metadata/, MANIFEST.json and citation metadata: CC0-1.0.
+License texts: LICENSES/. This selection was approved by Michael Haislip,
+subject to documented rights checks. Licensor: Michael Haislip, acting only
+within rights held or authorized to license. These notices do not assert
+exclusive rights in mathematical facts or rights in third-party works.
+
+Attribution: project coordinated by Michael Haislip; substantial research and
+manuscript contributions by OpenAI Codex and Anthropic Claude, as disclosed
+in CONTRIBUTIONS.md. Contact: michael.haislip.research@gmail.com.
+
+External dependencies and cited works retain their own terms. No third-party
+article PDFs or vendored Lean/mathlib/runtime are redistributed. Applicable
+third-party notices are in THIRD_PARTY_NOTICES.md and RIGHTS_REVIEW.md.
+
+These are privately prepared review files. Publication, account creation,
+platform-term acceptance, identifier registration and uploading remain
+unauthorized pending explicit approval. See RELEASE_STATUS.md.

@@ -1,0 +1,12 @@
+{
+  "status": "PASS",
+  "collision_cases": 49,
+  "max_displayed_k": 257,
+  "max_common_ring_replayed": 262144,
+  "direct_output_site_comparisons": 349974,
+  "tiny_affine_maps_checked": 4164,
+  "strict_R_greater_than_dimension_negative_control": true,
+  "fixed_eight_direction_failure_at_r8": true,
+  "rule150_linear_negative_control": true,
+  "certificate_sha256": "d553f4742b7e8ab3acfe0458ee5f88c5222000804c3f126f8c817e29de6f5c21"
+}

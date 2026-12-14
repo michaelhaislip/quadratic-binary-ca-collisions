@@ -1,0 +1,17 @@
+{
+  "purpose": "Human-readable preparation record; NOT an authenticated API payload",
+  "title": "Periodic collisions for every quadratic binary cellular automaton",
+  "proposed_human_contributor": {
+    "name": "Michael Haislip",
+    "email": "michael.haislip.research@gmail.com",
+    "role": "Project initiator/coordinator with research direction and methodological oversight; not independent proof verifier",
+    "orcid": null
+  },
+  "ai_disclosure": "Michael Haislip is the project initiator and coordinator. His role included\nproblem selection, research direction and constraints, methodological oversight,\nresource authorization, coordination, and provision of research materials.\nResearch direction and methodological oversight describe project-level choices\nand review requirements; they do not imply independent mathematical validation.\nHe is not a professional mathematician and has not independently verified the\nmathematical proofs.\n\nOpenAI Codex and Anthropic Claude made substantial contributions to mathematical\nexploration, derivation, proof development and criticism, verification,\ncomputational experimentation, literature investigation, and manuscript\ndevelopment. This was substantive AI-assisted research, not merely copyediting.\nTheir respective execution and review capabilities are recorded: historical\nClaude reasoning/code review is not described as independent computational\nexecution. Neither system is a human contributor or proposed human author.\n\nNo independent human mathematical peer review has occurred. Finite exact checks\nand the polygon paper's partial Lean interfaces do not establish whole-theorem\nformal verification or historical priority. No affiliation, credential,\nendorsement, or human mathematical authorship is invented. Michael's contributor\nrole does not imply authorship of the proofs. Exact model versions are stated\nonly where supported by retained records.\n\nProject contact: michael.haislip.research@gmail.com\n",
+  "human_mathematical_authorship_claimed": false,
+  "license_selection": "CC-BY-4.0",
+  "human_understanding_form_response": null,
+  "personal_attestations_accepted": false,
+  "platform_terms_accepted": false,
+  "publication_authorized": false
+}

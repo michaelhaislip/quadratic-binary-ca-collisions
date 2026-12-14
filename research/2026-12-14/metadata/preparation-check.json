@@ -1,0 +1,21 @@
+{
+  "release": "rc2-review",
+  "math_sections_byte_identical": true,
+  "unchanged_code_proof_and_certificate_files": [
+    "verification/scripts/CANONICAL_HASHES.json",
+    "verification/scripts/check_refined_period.py",
+    "verification/scripts/construct_general.py",
+    "verification/scripts/COPY_PROVENANCE.json",
+    "verification/scripts/EXPECTED.json",
+    "verification/scripts/GENERAL_CERTIFICATES.jsonl",
+    "verification/scripts/INVALID_GENERAL_CERTIFICATE.jsonl",
+    "verification/scripts/run_verification.py",
+    "verification/scripts/verify_general.py"
+  ],
+  "cff": "JSON-compatible YAML; required fields, references, types, patterns and constraints applicable to this record checked against retrieved CFF1.2 schema",
+  "cff_schema_sha256": "e121a2844dd09233abbc9198ca26c5321316ca2b3ef2f0c57a2ad780d60169a4",
+  "pdf_build": "Tectonic; rendered all pages; visual inspection recorded in final approval materials",
+  "mathematical_suites_rerun": false,
+  "new_research": false,
+  "publication_authorized": false
+}

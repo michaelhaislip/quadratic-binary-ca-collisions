@@ -1,0 +1,39 @@
+{
+  "@context": "https://schema.org",
+  "@type": "ScholarlyArticle",
+  "name": "Periodic collisions for every quadratic binary cellular automaton",
+  "abstract": "For a uniform synchronous one-step single-track cellular automaton on the one-dimensional binary full shift, every local rule of Boolean algebraic degree exactly two has a nontrivial periodic collision. For displayed window length k>=2 and P the least power of two at least k, a collision exists on the P^2 ring and every multiple; k<=P^2<4k^2. A cyclic-polynomial direction makes the collision equations an affine recurrence, closed using an elementary fixed-iterate lemma valid even for singular maps. A rule-dependent bound refines the period. The universal claim rests on a conventional proof; selected exact certificates and finite controls are corroboration, not a universal proof or formalization. Priority and human accountability remain unresolved.",
+  "inLanguage": "en",
+  "keywords": [
+    "cellular automata",
+    "Boolean functions",
+    "quadratic local rules",
+    "periodic collisions",
+    "affine dynamics"
+  ],
+  "version": "rc2-review",
+  "creativeWorkStatus": "Independently unreviewed; final approval copy",
+  "encoding": [
+    {
+      "@type": "MediaObject",
+      "encodingFormat": "application/pdf",
+      "contentUrl": "../paper/manuscript.pdf"
+    },
+    {
+      "@type": "MediaObject",
+      "encodingFormat": "application/x-tex",
+      "contentUrl": "../paper/manuscript.tex"
+    }
+  ],
+  "description": "Creator, DOI, public URL and operative license deliberately omitted pending approval. Relative artifact paths are local; replace with approved absolute URLs before deployment.",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "contributor": {
+    "@type": "Role",
+    "roleName": "Project initiator and coordinator; research direction and methodological oversight, without independent proof verification",
+    "contributor": {
+      "@type": "Person",
+      "name": "Michael Haislip",
+      "email": "michael.haislip.research@gmail.com"
+    }
+  }
+}

@@ -1,0 +1,68 @@
+[
+  {
+    "file": "grassi.pdf",
+    "pages": 54,
+    "bytes": 1104786,
+    "sha256": "59afaacbba7412fe48b775a60cb463f66f1b06a3ea27e9c1cc08bff79dcd18f3"
+  },
+  {
+    "file": "grassi2.pdf",
+    "pages": 26,
+    "bytes": 480811,
+    "sha256": "186d4d6dc5e14c9dc9c7e838a79e09a4d152f2ce8bf637460aa28f52691ded7d"
+  },
+  {
+    "file": "nobe2004.pdf",
+    "pages": 17,
+    "bytes": 196625,
+    "sha256": "41ecf7c4de1b9b2dd6ec7c36d281333a961c74bcbce5a4f22356e57a865d7ce8"
+  },
+  {
+    "file": "zhao.pdf",
+    "pages": 17,
+    "bytes": 409313,
+    "sha256": "f6e5cd9281e81ac9f15a9c4b269ac7deeee308faf20f0646545699eca3b2efb3"
+  },
+  {
+    "file": "kriepke.pdf",
+    "pages": 13,
+    "bytes": 433697,
+    "sha256": "5d3d4967184e871881cd0227a230daf887616348bdac05917c842a3d0b05f502"
+  },
+  {
+    "file": "kriepke2.pdf",
+    "pages": 16,
+    "bytes": 362442,
+    "sha256": "186045ac3eb6807e7f39d2953ecef1d308ecc0d477af68995d1664f990f49245"
+  },
+  {
+    "file": "liu.pdf",
+    "pages": 20,
+    "bytes": 531315,
+    "sha256": "c877fd1bda1e587697139ae9968ae4e4997f07eb8a877c689a2b8eb1068dd491"
+  },
+  {
+    "file": "lyu.pdf",
+    "pages": 15,
+    "bytes": 510274,
+    "sha256": "a272d277b3b5968e3a545941d9f30c6c94375b32d9892c57dcf6c42df9b0f63a"
+  },
+  {
+    "file": "corrigendum_2026.pdf",
+    "pages": 7,
+    "bytes": 578397,
+    "sha256": "0979bbda2cebd02e35b6d9676fa1885648ad2b20a5731101d5d3e3e062a04c3c"
+  },
+  {
+    "file": "bors_wang_2021.pdf",
+    "pages": 29,
+    "bytes": 298104,
+    "sha256": "acf1024775a9c718c112bb621f675047c9958e7b5e17ecd62e6fcbbdf333739e"
+  },
+  {
+    "file": "fripertinger_1996_preprint.pdf",
+    "pages": 22,
+    "bytes": 264121,
+    "sha256": "d559997e61fe9b3cd586514cea9b76625bbde8a8b09a1344c13abf14d46b4336"
+  }
+]

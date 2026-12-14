@@ -1,0 +1,187 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,amsthm,booktabs}
+\usepackage[colorlinks=true,linkcolor=blue,citecolor=blue,urlcolor=blue]{hyperref}
+\urlstyle{same}
+\pagestyle{plain}
+\setlength{\emergencystretch}{2em}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newcommand{\F}{\mathbb F_2}
+\newcommand{\im}{\operatorname{im}}
+\newcommand{\ord}{\operatorname{ord}}
+\title{Periodic collisions for every quadratic\protect\\binary cellular automaton}
+\author{\small Michael Haislip --- project initiator and coordinator\\\small No human mathematical authorship claimed\\\small Project contact: \href{mailto:michael.haislip.research@gmail.com}{michael.haislip.research@gmail.com}}
+\date{Final release prepared for approval, 14 December 2026}
+\begin{document}
+\maketitle
+\begin{abstract}
+We consider uniform, synchronous, one-step cellular automata on the one-dimensional full binary shift whose finite-neighborhood local rule has Boolean algebraic degree exactly two. For a rule displayed on a window of length $k$, let $P$ be the least power of two at least $k$. We give a constructive argument producing distinct $P^2$-periodic configurations with the same image. Consequently the full-shift map is not injective, and the induced map is not injective on every finite ring whose length is a positive multiple of $P^2$. The common collision length satisfies $P^2<4k^2$. The argument chooses a periodic difference direction by a cyclic polynomial calculation, converts the collision equations into an affine finite-state recurrence, and closes the recurrence using an elementary fixed-iterate lemma for affine maps, including singular maps. A refinement gives smaller rule-dependent periods. Linear-only variables outside the quadratic support are permitted. Exact computational certificates corroborate selected constructions and boundary cases; the universal assertion rests on the proof. This draft is offered for critical mathematical and priority examination. It has received internal AI-fellow scrutiny, not external validation, and no historical-priority claim is made.
+\end{abstract}
+\noindent\textbf{Keywords:} cellular automata; Boolean functions; quadratic rules; periodic collisions; affine dynamics.\\
+\textbf{MSC:} 68Q80.
+
+\section{Statement and conventions}
+All algebra is over $\F$. Let $k\geq2$ and let $f:\F^k\to\F$ have algebraic normal form
+\begin{equation}\label{anf}
+ f(X)=c+L(X)+Q(X),\qquad
+ Q(X)=\sum_{0\leq a<b<k}q_{ab}X_aX_b\ne0,
+\end{equation}
+where $L$ is linear. Thus ``quadratic'' means degree \emph{exactly} two after Boolean reduction. Define
+\[
+ F(x)_i=f(x_i,x_{i+1},\ldots,x_{i+k-1}),\qquad i\in\mathbb Z.
+\]
+On a ring of length $n$, the same formula with indices modulo $n$ defines $F_n:\F^n\to\F^n$. A word of length $n$ is identified with its bi-infinite periodic extension; its primitive period need not be $n$.
+
+\begin{theorem}\label{main}
+Let $P$ be the least power of two with $P\geq k$. There exist distinct $P^2$-periodic configurations $x,y\in\F^{\mathbb Z}$ satisfying $F(x)=F(y)$. Thus $F_{P^2}$ and every $F_n$ with $P^2\mid n$ are noninjective. The full-shift map $F$ is noninjective and hence not reversible. Moreover, $k\leq P^2<4k^2$.
+\end{theorem}
+
+No essential dependence on every slot or either endpoint is required. A finite set of integer offsets is translated into an interval, with unused coefficients zero. Its displayed length is the number of positions in that interval, not the number of offsets used. Translation of the input window merely shifts output coordinates and preserves collisions.
+
+The conclusion does not assert noninjectivity at every ring length, nonsurjectivity, or failure of preinjectivity. A periodic collision is generally not a finitely supported difference. The theorem excludes affine rules with $Q=0$, larger alphabets, multiple tracks, position-dependent or partitioned updates, second-order systems, and higher spatial dimensions.
+
+\section{Prior results and the candidate contribution}
+Haugland and Omland pose the existence question for degree-two proper liftings in Question~2.4 of their 2024 preprint and Question~2.3 of its 2026 revision~\cite{HO}. A proper lifting requires finite-ring bijectivity at every ring length $n\geq k$. Theorem~\ref{main} precludes this for exact quadratics by furnishing an explicit collision length $P^2\geq k$. Their Proposition~3.5 supplies a related last-variable recurrence in a restricted permutive setting. Their almost-lifting results concern a weaker property; Remark~4.1 of~\cite{almost} also states the correspondence between proper liftings and full-shift injectivity.
+
+Daemen, Govaerts and Vandewalle~\cite{DGV}, and Daemen's thesis~\cite{Daemen}, establish the finite-ring/local distinction, cyclic-polynomial methods, and special nonlinear constructions. In particular, the known even-ring obstruction for $\chi$ is stronger for that specific rule than our generic bound. Grassi et al.~\cite{GOPS}, Corollary~1 of the inspected revision, already exclude binary two-variable quadratic liftings; their principal small-local-map results assume odd primes, and their Section~6 uses difference-based linear collision solving. Giordani et al.~\cite{GGOP}, Theorem~1 and Section~4, study alternating two-variable local maps over odd prime fields, outside our uniform binary model. The Urani--Grassi corrigendum~\cite{UG} corrects Neptune external-round degree-growth conditions. It does not amend those invertibility statements in its text; this observation is not certification of the paper's other claims.
+
+Fu's five-slot result~\cite{Fu} gives stronger coverage of forbidden ring lengths in that restricted width. Nobe--Yura~\cite{NY} classify elementary rules reversible for infinitely many ring sizes and supply graph criteria. Their selected four-input table is not used here as an exhaustive classification. Structured $\chi$ families in Kriepke--Kyureghyan~\cite{KKodd,KKeven}, Zhao--Tang--Wang~\cite{ZTW}, and Lyu et al.~\cite{Lyu} already exploit quotient rings, composition identities, and periodic obstructions. We deduce full-shift noninjectivity for the even-siblings family's specified nonidentity members from its forbidden periods; this is not attributed as the authors' explicit statement. Liu et al.~\cite{Liu} use affine inverse recurrences with particular prerequisites; their all-size involution has local degree four. Position-dependent quadratic permutations such as ChiChi are outside our uniform-update model.
+
+Boolean differentiation, cyclic polynomial operators, Frobenius identities, affine dynamics, finite-state recurrences, and periodic repetition are established ingredients. The affine lemma below is an elementary consequence of classical affine cycle structure, not a claimed new lemma. The candidate contribution is their combination for \emph{every} finite-neighborhood exact quadratic, together with the common $P^2$ bound. No equivalent general theorem or bound was identified in the bounded source review, which does not establish historical priority. The accompanying priority assessment records versions, reading limits, and remaining attribution uncertainty.
+
+\section{Selecting a periodic collision direction}
+Let $A$ be the symmetric zero-diagonal matrix with $A_{ab}=A_{ba}=q_{ab}$ for $a<b$. Direct expansion of~\eqref{anf} gives
+\begin{equation}\label{difference}
+ f(X+d)+f(X)=L(d)+Q(d)+X^{\top}Ad.
+\end{equation}
+Indeed, each quadratic monomial contributes $q_{ab}(X_ad_b+X_bd_a+d_ad_b)$; constants cancel and the linear part contributes only $L(d)$.
+
+Let $v$ be the largest index appearing in $Q$. Then $1\leq v\leq k-1$, and
+\[
+ N(z)=\sum_{j<v}q_{jv}z^j
+\]
+is nonzero of degree at most $v-1<P$. Let $r=\ord_{z+1}N$, computed in $\F[z]$ \emph{before} reducing modulo a period. In particular, $r<P$.
+
+Identify $P$-periodic directions with
+\[
+ R_P=\F[z]/(z^P-1)=\F[z]/((z+1)^P),\qquad
+ D(z)=\sum_{i=0}^{P-1}d_i z^i.
+\]
+The coefficient of $z^i$ in $N(z^{-1})D(z)$ is $\sum_{j<v}q_{jv}d_{i+j}$. Here $z$ is a unit. Inversion sends $z+1$ to $z^{-1}(z+1)$, so $N(z^{-1})$ has multiplicity $r$ and is a unit times $(z+1)^r$. Its image ideal therefore contains
+\[
+ J_P=(z+1)^{P-1}=1+z+\cdots+z^{P-1}.
+\]
+The last identity follows by dividing the polynomial identity $(z+1)^P=z^P+1$ by $z+1$. Choose $D$ with $N(z^{-1})D=J_P$. The associated direction is nonzero and satisfies
+\begin{equation}\label{leading}
+ \sum_{j<v}q_{jv}d_{i+j}=1\quad\text{for every }i\in\mathbb Z.
+\end{equation}
+
+\section{Affine recurrence and periodic closure}
+Write $d_{[i]}=(d_i,\ldots,d_{i+k-1})$. Substituting~\eqref{leading} into~\eqref{difference}, the requirement that the difference vanish becomes
+\begin{equation}\label{recurrence}
+ x_{i+v}=L(d_{[i]})+Q(d_{[i]})+
+       \sum_{j<v}(Ad_{[i]})_j x_{i+j}.
+\end{equation}
+No background variable beyond $v$ occurs. In particular, purely linear slots beyond the quadratic support remain in the forcing $L(d_{[i]})$; they do not enlarge the recurrence's memory. Its $v$-bit state $(x_i,\ldots,x_{i+v-1})$ advances by an affine transition depending periodically on $i$, with period $P$. The composition of $P$ transitions from phase zero is an affine map $G:\F^v\to\F^v$, possibly singular.
+
+\begin{lemma}[Affine fixed iterate]\label{affine}
+For $G(w)=Bw+b$ on $\F^m$, if $T$ is a power of two with $T>m$, then $G^T$ has a fixed point. No invertibility hypothesis on $B$ is needed.
+\end{lemma}
+\begin{proof}
+Put $C=B+I$. Polynomial identities in characteristic two give
+\[
+ B^T=I+C^T,\qquad \sum_{j=0}^{T-1}B^j=C^{T-1}.
+\]
+For the second identity, use $\sum_{j<T}(1+t)^j=t^{T-1}$ in $\F[t]$ and then substitute $C$. This is not division by a matrix. Consequently
+\[
+ G^T(w)=w+C^Tw+C^{T-1}b.
+\]
+The descending images of $C^j$ stabilize by $j=m$: equality at any consecutive pair persists under $C$, and at most $m$ strict dimension drops are possible. Since $T-1\geq m$, we have $\im C^{T-1}=\im C^T$. Thus the equation $C^Tw=C^{T-1}b$ is solvable, giving the required fixed point.
+\end{proof}
+
+For invertible $B$, the lemma follows from the unipotent-block cycle calculations in Fripertinger~\cite{Frip}, Lemma~2 and proof of Theorem~3 in the author preprint, restated in Bors--Wang~\cite{BW}, Proposition~2.1. These sources treat invertible linear parts. To recover the singular case, decompose $B$ into primary blocks. On every block whose irreducible polynomial is not $X-1$, including a nilpotent $X$-block, $I-B$ is invertible, so an affine fixed point can be chosen. On an $X-1$ block of dimension $e\leq m$, classical cycle lengths divide the least power of two strictly greater than $e$, hence divide $T$. Combining block points proves the stated consequence. The earliest historical formulation has not been determined.
+
+The strict inequality in the lemma cannot be removed: a nilpotent Jordan block $C$ of size four, $B=I+C$, and a translation vector $b$ with $C^3b\ne0$ give $G^4(w)=w+C^3b$, with no fixed point. This says nothing about optimality of the cellular-automaton bound.
+
+\begin{proof}[Proof of Theorem~\ref{main}]
+Apply Lemma~\ref{affine} to the $P$-step map $G$ with $m=v$ and $T=P$; indeed $v<k\leq P$. Choose $w$ fixed by $G^P$. Starting the recurrence~\eqref{recurrence} at state $w$ and phase zero, after $P^2$ individual transitions both the state and coefficient phase return.
+
+For completeness, the seam closure does not assume an invertible transition. Repeat this finite closed walk of states in both time directions. Adjacent states overlap in their $v-1$ shared shift-register entries. Reading their first coordinates therefore defines a $P^2$-periodic sequence $x$ whose consecutive $v$-tuples are exactly those states. Every transition, including the last-to-first transition, satisfies~\eqref{recurrence}. Set $y=x+d$. Because $P\mid P^2$, the direction also closes on this ring; it is nonzero, so $x\ne y$. Equations~\eqref{difference}--\eqref{recurrence} give $F(x)=F(y)$ everywhere. Repeating the two words yields a collision on every multiple of $P^2$. Finally, minimality of $P$ gives $P<2k$ and hence $P^2<4k^2$.
+\end{proof}
+
+\section{A rule-dependent refinement}
+\begin{proposition}\label{refined}
+Let $u,v$ be the least and greatest indices appearing in $Q$, let $s=v-u$, and set
+\[
+ N_0(z)=\sum_{j=u}^{v-1}q_{jv}z^{j-u},\qquad r=\ord_{z+1}N_0.
+\]
+Let $p$ be the least power of two strictly greater than $r$, and $T$ the least power of two strictly greater than $s$. There is a nontrivial periodic collision with period dividing $pT$. An allowed collision ring of length at least $k$ is
+\[
+ n=\max(P,pT),\qquad n\mid P^2.
+\]
+\end{proposition}
+\begin{proof}
+The correlation operator on $p$-periodic directions is multiplication by $z^{-u}N_0(z^{-1})$. Because $p>r$, reduction modulo $(z+1)^p$ preserves its multiplicity $r$, even when $p<k$. As above, its image contains the all-ones word; $r=0$ permits $p=1$.
+
+Reindex $t=i+u$ in~\eqref{recurrence}. All background coefficients outside $u,\ldots,v$ vanish, leaving a recurrence on the $s$ entries $x_t,\ldots,x_{t+s-1}$. Linear-only slots outside either end contribute solely to $p$-periodic forcing. The $p$-step affine map has a fixed $T$-th iterate by Lemma~\ref{affine}, so the same closed-walk construction gives a collision of period dividing $pT$. As $r\leq s-1$ and $s+1\leq k$, both $p,T\leq P$. All lengths are powers of two; hence $pT\mid\max(P,pT)\mid P^2$, and repetition gives the assertion.
+\end{proof}
+
+\section{Exact verification and its limits}
+The accompanying standard-library Python constructor implements Proposition~\ref{refined}, not a separate implementation of the uniform direction in the main proof. It solves binary linear systems, evaluates affine maps on zero and basis vectors, and selects fixed iterates. A separate verifier imports none of the constructor, directly evaluates the two global images from their algebraic normal forms, and independently computes multiplicity using binomial parity.
+
+The frozen data contain 49 targeted collision certificates, including gaps, translated negative offsets, multiplicities beyond eight, and linear-only tails at both ends. The largest displayed window is $k=257$; the largest constructed ring has 8,192 sites. Direct replay checks 21,674 constructed-ring sites. A further 328,300 comparisons repeat the same words on common $P^2$ rings, up to 262,144 sites. The latter are consistency checks, not independent new collision evidence.
+
+All 4,164 affine maps in dimensions one through three satisfy the tested lemma. A dimension-four control rejects the false extension $T=m=4$ and accepts $T=8$. A multiplicity-eight control shows why an unchanged eight-periodic direction is insufficient. Affine rule 150 is bijective on the tested power-of-two rings, protecting the exact-degree hypothesis. A deliberately corrupted certificate is rejected. These are bounded controls, not exhaustive testing of the universal theorem or a proof of novelty.
+
+The construction and universal proof were internally scrutinized by the two AI fellows Codex and Claude. The generalization was independently reconstructed before the complete proposed proof was shown to the second fellow; the stronger bound and subsequent source issues then received adversarial scrutiny. Claude's Board tools were read-only: independent reasoning and code/source review must not be described as an independent execution of the computations. No external mathematical reviewer, proof assistant, or journal has validated this work.
+
+\section*{Contributions, AI use and review status}
+Michael Haislip is the project initiator and coordinator. His role included
+problem selection, research direction and constraints, methodological oversight,
+resource authorization, coordination, and provision of research materials.
+Research direction and methodological oversight describe project-level choices
+and review requirements; they do not imply independent mathematical validation.
+He is not a professional mathematician and has not independently verified the
+mathematical proofs.
+
+OpenAI Codex and Anthropic Claude made substantial contributions to mathematical
+exploration, derivation, proof development and criticism, verification,
+computational experimentation, literature investigation, and manuscript
+development. This was substantive AI-assisted research, not merely copyediting.
+Their respective execution and review capabilities are recorded: historical
+Claude reasoning/code review is not described as independent computational
+execution. Neither system is a human contributor or proposed human author.
+
+No independent human mathematical peer review has occurred. The finite exact checks do not establish a universal proof or historical priority.
+This cellular-automaton result has not been formalized in a proof assistant. No affiliation, credential,
+endorsement, or human mathematical authorship is invented. Michael's contributor
+role does not imply authorship of the proofs. Exact model versions are stated
+only where supported by retained records.
+
+Project contact: \href{mailto:michael.haislip.research@gmail.com}{michael.haislip.research@gmail.com}
+
+\section*{Data availability}
+The review packet includes editable manuscript source, source/version notes, contribution disclosure, the exact constructor and independent verifier, 49 certificates, expected checksums, negative controls, and a scratch-directory reproduction runner. These materials are prepared for private review; no public archive or submission is claimed. Full third-party PDFs and private Agent Board transcripts are not distributed in that packet. The bounded priority assessment documents the uninspected 1967 Wang full text and the distinction between primary-source evidence and absence-of-search evidence.
+
+\begin{thebibliography}{99}\small
+\bibitem{HO} J. K. Haugland and T. Omland, New classes of reversible cellular automata, arXiv:2411.00721, v1 (2024), Question 2.4; v2 (2026), Question 2.3 and Proposition 3.5. \url{https://arxiv.org/abs/2411.00721}.
+\bibitem{almost} J. K. Haugland and T. Omland, Shift-invariant transformations and almost liftings, \emph{Cryptography and Communications} (online 2025). \url{https://doi.org/10.1007/s12095-025-00848-w}.
+\bibitem{DGV} J. Daemen, R. Govaerts and J. Vandewalle, Invertible shift-invariant transformations on binary arrays, \emph{Applied Mathematics and Computation} 62 (1994), 259--277. \url{https://doi.org/10.1016/0096-3003(94)90087-6}.
+\bibitem{Daemen} J. Daemen, \emph{Cipher and Hash Function Design: Strategies Based on Linear and Differential Cryptanalysis}, doctoral thesis (1995), author-hosted 2004 formatting edition, Chapter 6. \url{https://cs.ru.nl/~joan/papers/JDA_Thesis_1995.pdf}.
+\bibitem{GOPS} L. Grassi, S. Onofri, M. Pedicini and L. Sozzi, Invertible quadratic non-linear layers for MPC-/FHE-/ZK-friendly schemes over $\mathbb F_p^n$: application to Poseidon, \emph{IACR Transactions on Symmetric Cryptology} 2022(3), 20--72; inspected 2023 revision, Corollary 1 and Section 6. \url{https://eprint.iacr.org/2021/1695}.
+\bibitem{GGOP} G. Giordani, L. Grassi, S. Onofri and M. Pedicini, Invertible quadratic non-linear functions over $\mathbb F_p^n$ via multiple local maps, ePrint 2023/690, inspected 26-page version, Theorem 1 and Section 4. \url{https://eprint.iacr.org/2023/690}.
+\bibitem{UG} M. Urani and L. Grassi, Corrigendum to ``Invertible quadratic non-linear layers for MPC-/FHE-/ZK-friendly schemes over $\mathbb F_p^n$: application to Poseidon'', \emph{IACR Transactions on Symmetric Cryptology} 2026(1), 527--532. \url{https://doi.org/10.46586/tosc.v2026.i1.527-532}.
+\bibitem{Fu} H. Fu, Finite-ring obstructions for quadratic binary radius-two cellular automata, arXiv:2609.35921v1 (2026), Sections 4, 9 and 11. \url{https://arxiv.org/abs/2609.35921}.
+\bibitem{NY} A. Nobe and F. Yura, On reversibility of cellular automata with periodic boundary conditions, \emph{Journal of Physics A} 37 (2004), 5789--5804. \url{https://doi.org/10.1088/0305-4470/37/22/006}.
+\bibitem{KKodd} B. Kriepke and G. Kyureghyan, Algebraic structure of the iterates of $\chi$, author final-submission version (23 May 2024); version hash in the accompanying priority assessment.
+\bibitem{KKeven} B. Kriepke and G. Kyureghyan, There are siblings of $\chi$ which are permutations for $n$ even, arXiv:2509.24839v1 (2025). \url{https://arxiv.org/abs/2509.24839v1}.
+\bibitem{ZTW} X.-X. Zhao, D. Tang and Z.-X. Wang, A family of invertible shift-invariant maps with strong arithmetic properties, ePrint 2026/1249, inspected 17-page version. \url{https://eprint.iacr.org/2026/1249}.
+\bibitem{Lyu} C. Lyu, M. Yuan, D. Zheng, S. Sun and S. Li, A generalized $\chi_n$-function, 15-page manuscript (2026), version as provided to the project; hash in the accompanying priority assessment.
+\bibitem{Liu} F. Liu, V. Dixit, S. Sarkar, W. Meier and T. Isobe, Finding the inverse of some shift invariant transformations, 20-page manuscript, undated version as provided to the project; hash in the accompanying priority assessment.
+\bibitem{Frip} H. Fripertinger, Cycle indices of linear, affine and projective groups, \emph{Linear Algebra and its Applications} 263 (1997), 133--156. \url{https://doi.org/10.1016/S0024-3795(96)00530-7}. Inspected author preprint dated 6 August 1996, pp. 10--12, Lemma 2 and proof of Theorem 3: \url{https://imsc.uni-graz.at/fripertinger/papers/art10p.pdf}.
+\bibitem{BW} A. Bors and Q. Wang, Coset-wise affine functions and cycle types of complete mappings, \emph{Finite Fields and Their Applications} 83 (2022), 102088. \url{https://doi.org/10.1016/j.ffa.2022.102088}. Inspected arXiv:2109.03922v1 (2021), Proposition 2.1.
+\end{thebibliography}
+\end{document}

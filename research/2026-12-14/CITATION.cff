@@ -1,0 +1,15 @@
+{
+  "cff-version": "1.2.0",
+  "message": "Cite this reproducibility package; Michael Haislip is its project initiator/coordinator. This record does not assign mathematical proof authorship.",
+  "type": "dataset",
+  "title": "Reproducibility package: Periodic collisions for every quadratic binary cellular automaton",
+  "version": "rc2-review",
+  "authors": [
+    {
+      "family-names": "Haislip",
+      "given-names": "Michael",
+      "email": "michael.haislip.research@gmail.com"
+    }
+  ],
+  "abstract": "Independently unreviewed research with substantial Codex and Claude contributions. Michael Haislip is not a professional mathematician and has not independently verified the mathematical proofs. Private final approval copy."
+}

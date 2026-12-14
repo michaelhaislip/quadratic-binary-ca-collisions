@@ -1,0 +1,6 @@
+{
+  "historical_crlf_sha256": "d553f4742b7e8ab3acfe0458ee5f88c5222000804c3f126f8c817e29de6f5c21",
+  "canonical_lf_sha256": "16a49f053070dbc4e797442add9554c1bf62659d68287ab4d062e9aca4380526",
+  "records": 49,
+  "note": "Only line endings normalized; full substantive content compared. No actual Unix execution claimed."
+}

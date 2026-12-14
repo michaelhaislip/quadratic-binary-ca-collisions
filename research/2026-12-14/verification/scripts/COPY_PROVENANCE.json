@@ -1,0 +1,26 @@
+[
+  {
+    "file": "construct_general.py",
+    "origin": "investigations\\phase_iv\\construct_general.py",
+    "bytes": 6153,
+    "sha256": "2e77fa3fa721f4c6216e1b929d2eb24eb9ab0170cabd7610855e858a5a425306"
+  },
+  {
+    "file": "verify_general.py",
+    "origin": "investigations\\phase_iv\\verify_general.py",
+    "bytes": 5686,
+    "sha256": "9dd0deb3a722e188c73d6a1363c7c1f70c99b52fdfad17e9a63a6e26f8a32f48"
+  },
+  {
+    "file": "GENERAL_CERTIFICATES.jsonl",
+    "origin": "investigations\\phase_iv\\GENERAL_CERTIFICATES.jsonl",
+    "bytes": 59661,
+    "sha256": "d553f4742b7e8ab3acfe0458ee5f88c5222000804c3f126f8c817e29de6f5c21"
+  },
+  {
+    "file": "INVALID_GENERAL_CERTIFICATE.jsonl",
+    "origin": "investigations\\phase_iv\\INVALID_GENERAL_CERTIFICATE.jsonl",
+    "bytes": 237,
+    "sha256": "f93d6ae6cc25dbce805c8ab1386bef488e4a67f63a310318d61d39a0091edd78"
+  }
+]

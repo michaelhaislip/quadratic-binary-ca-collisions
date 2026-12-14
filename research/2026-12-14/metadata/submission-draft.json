@@ -1,0 +1,41 @@
+{
+  "title": "Periodic collisions for every quadratic binary cellular automaton",
+  "description": "For a uniform synchronous one-step single-track cellular automaton on the one-dimensional binary full shift, every local rule of Boolean algebraic degree exactly two has a nontrivial periodic collision. For displayed window length k>=2 and P the least power of two at least k, a collision exists on the P^2 ring and every multiple; k<=P^2<4k^2. A cyclic-polynomial direction makes the collision equations an affine recurrence, closed using an elementary fixed-iterate lemma valid even for singular maps. A rule-dependent bound refines the period. The universal claim rests on a conventional proof; selected exact certificates and finite controls are corroboration, not a universal proof or formalization. Priority and human accountability remain unresolved.",
+  "version": "rc2-review",
+  "resource_type": "publication-preprint",
+  "language": "eng",
+  "keywords": [
+    "cellular automata",
+    "Boolean functions",
+    "quadratic local rules",
+    "periodic collisions",
+    "affine dynamics"
+  ],
+  "msc_suggestions": [
+    "68Q80"
+  ],
+  "creators": [],
+  "contributors": [
+    {
+      "name": "Michael Haislip",
+      "email": "michael.haislip.research@gmail.com",
+      "roles": [
+        "Project initiation",
+        "Coordination",
+        "Research direction",
+        "Methodological oversight"
+      ],
+      "independently_verified_proofs": false
+    }
+  ],
+  "license": "CC-BY-4.0",
+  "doi": null,
+  "public_url": null,
+  "status": "REVIEW_READY_NOT_SUBMITTED",
+  "required_decisions": [
+    "final public release approval",
+    "exact live venue attestations and account/ORCID details",
+    "final rights/consent confirmation"
+  ],
+  "disclosure": "Substantial AI mathematical research; no independent human mathematical peer review."
+}

@@ -1,0 +1,3 @@
+# Scope and limitations
+
+No proof assistant verifies this theorem. Forty-nine selected certificates are not exhaustive over all rules/windows. Repetition on common P^2 rings is a consistency check, not independent evidence. No assertion of nonsurjectivity, failure of preinjectivity, collision at every ring length or an optimal period is made. Affine rules (Q=0), larger alphabets, multiple tracks, alternating/position-dependent updates, second-order systems and higher spatial dimensions are outside scope. Historical priority, earliest affine-lemma attribution and later versions of supplied references remain uncertain. No independent human mathematical review exists.

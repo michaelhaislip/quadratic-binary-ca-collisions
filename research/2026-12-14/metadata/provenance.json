@@ -1,0 +1,18 @@
+{
+  "source_revision": "2026-11-26",
+  "manuscript_original_sha256": "8304070acf199816601df6c2fd23dc0e3a6998ed79ada5047208a270e2c742c6",
+  "pdf_original_sha256": "677a7015c67d5cf47aed29a7082474baa9532b3c71501ea60626f0082d6a1e79",
+  "originals_modified": false,
+  "adaptations": [
+    "Added separate independent finite witness-period check; frozen constructor/verifier/certificates unchanged",
+    "rc2 front matter/disclosure/contact/licenses/metadata only; protected mathematical sections unchanged"
+  ],
+  "verification_programs": [
+    "verification/scripts/run_verification.py",
+    "verification/scripts/check_refined_period.py"
+  ],
+  "rc1_manuscript_sha256": "8304070acf199816601df6c2fd23dc0e3a6998ed79ada5047208a270e2c742c6",
+  "review_manuscript_sha256": "c4ebf3a86fde8bc0455ce3ebf6e2b53dfa175d79ffaea48cf8a2928f0d017b17",
+  "review_pdf_sha256": "b18008b4afdc8eb2aaa0bde0e988aec52795f270f6b330ebfd92979b1e09a94c",
+  "protected_mathematics_unchanged": true
+}

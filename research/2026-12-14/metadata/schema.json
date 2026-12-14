@@ -1,0 +1,75 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Release-scoped claim/evidence supplement (not a universal theorem interchange standard)",
+  "type": "object",
+  "required": [
+    "schemaVersion",
+    "release",
+    "title",
+    "authoritativeArtifact",
+    "claims",
+    "humanPeerReviewed",
+    "noveltyEstablished",
+    "wholeTheoremFormalized"
+  ],
+  "properties": {
+    "schemaVersion": {
+      "const": "1.0"
+    },
+    "release": {
+      "type": "string"
+    },
+    "title": {
+      "type": "string"
+    },
+    "authoritativeArtifact": {
+      "type": "string"
+    },
+    "claims": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "locator",
+          "assumptions",
+          "statement",
+          "evidenceType",
+          "dependencies"
+        ],
+        "properties": {
+          "id": {
+            "type": "string"
+          },
+          "locator": {
+            "type": "string"
+          },
+          "assumptions": {
+            "type": "string"
+          },
+          "statement": {
+            "type": "string"
+          },
+          "evidenceType": {
+            "type": "string"
+          },
+          "dependencies": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          }
+        }
+      }
+    },
+    "humanPeerReviewed": {
+      "type": "boolean"
+    },
+    "noveltyEstablished": {
+      "type": "boolean"
+    },
+    "wholeTheoremFormalized": {
+      "type": "boolean"
+    }
+  }
+}
